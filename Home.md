@@ -13,3 +13,12 @@ The whole application is designed to demonstrate the concept of JAM STACK. Funct
 * SASS
 * Git
 
+## page description
+ * Home Page: https://my-json-server.typicode.com/mood-board/demo/products API is used to load content/product.
+ * Product page: https://my-json-server.typicode.com/mood-board/demo/products/${id} is used to fetch product detail.
+ * Cart page: local storage is used to render the cart details.
+ * Gift cart: Purely content base. Content is drawn from netlify.com
+ * help center: Purely content base. Content is drawn from netlify.com
+ * source code: Project link for source code
+    
+
